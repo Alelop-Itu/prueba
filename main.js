@@ -10,3 +10,10 @@ btn.addEventListener('click', () => {
         input.value = "";
     }
 });
+
+// Agrega esto al final del archivo
+list.addEventListener('click', (e) => {
+    if (e.target.tagName === 'LI') {
+        e.target.remove();
+    }
+});
